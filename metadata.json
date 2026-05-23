@@ -1,0 +1,8 @@
+{
+  "name": "Ayushman Hospital Begusarai",
+  "description": "A modern, professional, and fully responsive website for Ayushman Hospital Begusarai, featuring 24/7 emergency services, departmental expertise, doctor profiles, and real-time appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
